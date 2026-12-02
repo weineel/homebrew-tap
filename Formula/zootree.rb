@@ -1,25 +1,25 @@
 class Zootree < Formula
   desc "A multi-repo workspace management tool with worktree and terminal multiplexer integration"
   homepage "https://github.com/weineel/zootree"
-  version "0.2.4"
+  version "0.2.5"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/weineel/zootree/releases/download/v0.2.4/zootree-aarch64-apple-darwin.tar.xz"
-      sha256 "16cc52706e969f1d4d528e978ba00fc40b3849a3925353dd1f91e92ea07fe344"
+      url "https://github.com/weineel/zootree/releases/download/v0.2.5/zootree-aarch64-apple-darwin.tar.xz"
+      sha256 "58a13073691341dd5dfca7c9b96c7d85904097849d3bfcf5cd480ef64d48170f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/weineel/zootree/releases/download/v0.2.4/zootree-x86_64-apple-darwin.tar.xz"
-      sha256 "4454ce2694e13aaf3b72af9622c4e468306e4647fa91ef0818e7d4a5df96ad37"
+      url "https://github.com/weineel/zootree/releases/download/v0.2.5/zootree-x86_64-apple-darwin.tar.xz"
+      sha256 "88ec380ebf0c95b059e8f2da1f0d5a7a7f2e8cb6d1e85b4b08b21612a07e2a91"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/weineel/zootree/releases/download/v0.2.4/zootree-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "b700a98beeef7b9af3b9f9b4af0e2bbe82c1119a3043a792a57d9ab565893d5c"
+      url "https://github.com/weineel/zootree/releases/download/v0.2.5/zootree-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "3ca7ddb34957fcf0a78afca8f7e07c1a96a87a1a3ea402521710a731acba0ddc"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/weineel/zootree/releases/download/v0.2.4/zootree-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "cedf08cfac586909bcdf00d0872735ad7791e814f211a940511dcb00422c058e"
+      url "https://github.com/weineel/zootree/releases/download/v0.2.5/zootree-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "f25e4e2f02e0b7f3b3597bd6c3f9ef3e2315ffc91c7069f4fb84ca98e57c101f"
     end
   end
   license "MIT"
